@@ -1,0 +1,17 @@
+Solar Sail Simulation Validation Summary
+Generated: 2026-04-23T10:20:51.413812+00:00
+Overall result: PASS
+Checks passed: 11/11
+
+Detailed checks:
+- [PASS] Two-body orbital energy conservation: max relative drift=7.669e-06 (metric=7.669e-06, threshold=3.000e-03)
+- [PASS] Two-body angular momentum conservation: max relative drift=2.627e-15 (metric=2.627e-15, threshold=3.000e-03)
+- [PASS] Analytic benchmark: circular one-period closure: position error=0.854 km, velocity error=9.207e-04 km/s
+- [PASS] Analytic benchmark: elliptical state match: position error=22.456 km, velocity error=1.227e-02 km/s
+- [PASS] Step-size convergence (two-body): errors_km=[332.290, 167.553, 84.120], observed_order=0.988 (metric=9.878e-01, threshold=7.000e-01)
+- [PASS] Zero-torque rigid-body behavior: max |omega-omega0|=0.000e+00 rad/s, max orth error=1.346e-15, max |det-1|=6.661e-16
+- [PASS] SRP is zero in eclipse: in_eclipse=True, solar_flux=0.000e+00 W/m^2, |F_srp|=0.000e+00 N
+- [PASS] Attitude matrix orthonormality: max ||C^T C - I||_F = 3.437e-15 (metric=3.437e-15, threshold=1.000e-08)
+- [PASS] Attitude matrix determinant: det(C) range=[1.000000000, 1.000000000]
+- [PASS] NaN/Inf detection: none detected
+- [PASS] Unphysical state detection: none detected

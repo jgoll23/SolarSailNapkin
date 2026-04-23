@@ -1,0 +1,12 @@
+[project]
+name = "solar-sail-calc"
+version = "0.1.0"
+description = "One-orbit simulator from COEs with inertial position, atmospheric, and solar conditions"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "astropy>=7.2.0",
+    "matplotlib>=3.10.7",
+    "nrlmsise00>=0.1.2",
+    "numpy>=2.4.4",
+]
